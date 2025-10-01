@@ -12,7 +12,7 @@ function App() {
       <Route path="/login" element={<Login />} />
       <Route path="/register" element={<Register />} />
       <Route element={<ProtectedRoute />}>
-        <Route path="/dashboard" element={<DashboardLayoutBranding />} />
+        <Route path="/dashboard" ehhjhlement={<DashboardLayoutBranding />} />
       </Route>jj
       <Route path="*" element={<Navigate to="/dashboard" replace />} />
     </Routes>
