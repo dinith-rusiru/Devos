@@ -13,7 +13,7 @@ function App() {
       <Route path="/register" element={<Register />} />
       <Route element={<ProtectedRoute />}>
         <Route path="/dashboard" element={<DashboardLayoutBranding />} />
-      </Route>
+      </Route>jj
       <Route path="*" element={<Navigate to="/dashboard" replace />} />
     </Routes>
   );
