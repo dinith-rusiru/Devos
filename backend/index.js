@@ -14,7 +14,7 @@ dotenv.config({ path: './.env' });
 //     console.log('Connected to database');
 //     // app.on('error', (error) => {
 //     //     console.log(error);
-//     //     throw error;
+//     //     throw error;jrfrufrf
 //     // });
 //     // app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
 // });vv
